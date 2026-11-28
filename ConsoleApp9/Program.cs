@@ -1,4 +1,6 @@
-﻿namespace ConsoleApp9
+﻿using System.Drawing;
+
+namespace ConsoleApp9
 {
     internal class Program
     {
@@ -23,11 +25,18 @@
             #endregion
             #region Q04
             //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
-            Book b1 = new Book();
-            b1.G = Genre.Science;
-            Console.WriteLine(b1.G);
+            //Book b1 = new Book();
+            //b1.G = Genre.Science;
+            //Console.WriteLine(b1.G);
+            #endregion
+            #region Q05
+            //Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            Console.WriteLine((int)Genre.Fiction);
+            Console.WriteLine((int)Genre.NonFiction);
+            Console.WriteLine((int)Genre.Science);
             #endregion
         }
+
     }
     
 }
