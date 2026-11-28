@@ -1,6 +1,4 @@
-﻿using System.Drawing;
-
-namespace ConsoleApp9
+﻿namespace ConsoleApp9
 {
     internal class Program
     {
@@ -14,10 +12,15 @@ namespace ConsoleApp9
             #endregion
             #region Q02
             //Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile? Why?
-            Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
             //هتنطبع عادي لانه في نفس namespace
             #endregion
+            #region Q03
+            //Add a public string Title; field to Book.Set it and print it from Main.
+            Book book = new Book();
+            Console.WriteLine(book.title);
+            #endregion
+        }
     }
-}
 }
