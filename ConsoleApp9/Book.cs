@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Text;
+
+namespace ConsoleApp9
+{
+    internal class Book
+    {
+        private string Password = "secret";
+    }
+}
