@@ -18,9 +18,16 @@
             #endregion
             #region Q03
             //Add a public string Title; field to Book.Set it and print it from Main.
-            Book book = new Book();
-            Console.WriteLine(book.title);
+            //Book book = new Book();
+            //Console.WriteLine(book.title);
+            #endregion
+            #region Q04
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
+            Book b1 = new Book();
+            b1.G = Genre.Science;
+            Console.WriteLine(b1.G);
             #endregion
         }
     }
+    
 }
