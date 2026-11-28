@@ -11,7 +11,12 @@ namespace ConsoleApp9
             //Book b1 = new Book();
             //b1.password;
             //اداني ايرور لانه بالنسبه لانه مش بيكون غير داخل الكلاس الي هوه في بس
-            
+            #endregion
+            #region Q02
+            //Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile? Why?
+            Book book = new Book();
+            Console.WriteLine(book.copiesInStock);
+            //هتنطبع عادي لانه في نفس namespace
             #endregion
     }
 }
