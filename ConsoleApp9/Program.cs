@@ -41,8 +41,14 @@
             #endregion
             #region Q07
             //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString());
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString());
+            #endregion
+            #region Q08
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the r sult.
+            string genreText = "Science";
+            Genre genre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(genre);
             #endregion
         }
 
